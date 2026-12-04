@@ -13,3 +13,10 @@ git clone https://github.com/Blugold-Group/blugoldgroup_website.git
 cd blugoldgroup_website
 sudo caddy run
 ```
+
+## Setup
+
+Insert Info Here
+
+
+Tyler's cousin works with accessability in HTML

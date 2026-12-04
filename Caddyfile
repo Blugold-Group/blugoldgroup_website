@@ -8,6 +8,11 @@
 		rewrite * /about.html
 		file_server
 	}
+	handle_path /blog {
+		rewrite * /blog/index.html
+		file_server
+	}
+
 	handle_path /calendar {
 		redir https://blugoldconnect.uwec.edu/feeds?type=club&type_id=35774&tab=events permanent
 	}
